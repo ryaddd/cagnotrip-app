@@ -6,9 +6,16 @@ on:
     tags: ["testflight-*"]
 permissions:
   contents: read
+  actions: write # pour arrêter les autres Mac une fois l'app envoyée
 jobs:
   envoyer:
-    runs-on: macos-15
+    # Les Mac manquent parfois : le premier libre envoie l'app, puis arrête les autres.
+    # Même numéro de version partout : Apple refuse de toute façon un deuxième envoi identique.
+    strategy:
+      fail-fast: false
+      matrix:
+        mac: [macos-15, macos-15-intel, macos-26]
+    runs-on: ${{ matrix.mac }}
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -45,3 +52,8 @@ jobs:
       - name: Effacer la clé
         if: always()
         run: rm -f "$RUNNER_TEMP/cle.p8"
+      - name: Arrêter les autres Mac
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run cancel ${{ github.run_id }} --repo ${{ github.repository }} || true
