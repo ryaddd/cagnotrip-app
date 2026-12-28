@@ -39,7 +39,7 @@ jobs:
           mkdir -p sortie
           xcrun simctl bootstatus "$IPHONE" -b
           xcrun simctl install "$IPHONE" dd/Build/Products/Debug-iphonesimulator/Cagnotrip.app
-          xcrun simctl launch "$IPHONE" com.cagnotrip.app
+          xcrun simctl launch "$IPHONE" fr.cagnotrip.app
           sleep 45
           xcrun simctl io "$IPHONE" screenshot sortie/0-ouverture.png
       - name: Tester

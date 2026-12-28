@@ -1,0 +1,47 @@
+# Envoie l'app sur TestFlight. Ne part que sur une étiquette « testflight-… » : ./publie.sh testflight
+# Secrets à remplir dans GitHub : APPLE_CLE (contenu du fichier .p8), APPLE_CLE_ID, APPLE_ISSUER_ID.
+name: TestFlight
+on:
+  push:
+    tags: ["testflight-*"]
+permissions:
+  contents: read
+jobs:
+  envoyer:
+    runs-on: macos-15-intel
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Choisir Xcode 26 ou plus récent (exigé par Apple)
+        run: |
+          x=$(ls -d /Applications/Xcode_2[6-9]*.app | grep -vi beta | sort -V | tail -1)
+          sudo xcode-select -s "$x"
+          xcodebuild -version
+      - name: Fabriquer
+        run: |
+          xcodebuild archive -project ios/Cagnotrip.xcodeproj -scheme Cagnotrip -destination "generic/platform=iOS" \
+            -archivePath Cagnotrip.xcarchive CODE_SIGNING_ALLOWED=NO DEVELOPMENT_TEAM=5429J4LPRP \
+            CURRENT_PROJECT_VERSION=${{ github.run_number }}
+      - name: Signer et envoyer à Apple
+        env:
+          CLE: ${{ secrets.APPLE_CLE }}
+          CLE_ID: ${{ secrets.APPLE_CLE_ID }}
+          ISSUER: ${{ secrets.APPLE_ISSUER_ID }}
+        run: |
+          umask 077
+          printf '%s\n' "$CLE" > "$RUNNER_TEMP/cle.p8"
+          cat > options.plist <<'P'
+          <?xml version="1.0" encoding="UTF-8"?>
+          <plist version="1.0"><dict>
+          <key>method</key><string>app-store-connect</string>
+          <key>destination</key><string>upload</string>
+          <key>signingStyle</key><string>automatic</string>
+          <key>teamID</key><string>5429J4LPRP</string>
+          </dict></plist>
+          P
+          xcodebuild -exportArchive -archivePath Cagnotrip.xcarchive -exportOptionsPlist options.plist -exportPath export \
+            -allowProvisioningUpdates -authenticationKeyPath "$RUNNER_TEMP/cle.p8" \
+            -authenticationKeyID "$CLE_ID" -authenticationKeyIssuerID "$ISSUER"
+      - name: Effacer la clé
+        if: always()
+        run: rm -f "$RUNNER_TEMP/cle.p8"
