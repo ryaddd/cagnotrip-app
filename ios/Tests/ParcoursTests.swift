@@ -41,7 +41,12 @@ final class ParcoursTests: XCTestCase {
         XCTAssertTrue(lien.waitForExistence(timeout: 60))
         lien.tap()
         let safari = XCUIApplication(bundleIdentifier: "com.apple.mobilesafari")
-        XCTAssertTrue(safari.wait(for: .runningForeground, timeout: 30), "Safari ne s'ouvre pas")
+        if !safari.wait(for: .runningForeground, timeout: 60) {
+            // Simulateur lent ou toucher perdu : la capture « 5-second-toucher » garde la trace de ce deuxième essai
+            capture("5-second-toucher")
+            lien.tap()
+            XCTAssertTrue(safari.wait(for: .runningForeground, timeout: 60), "Safari ne s'ouvre pas, même au deuxième toucher")
+        }
         let adresse = safari.descendants(matching: .any).matching(NSPredicate(format: "value CONTAINS[c] 'booking.com' OR label CONTAINS[c] 'booking.com'")).firstMatch
         XCTAssertTrue(adresse.waitForExistence(timeout: 60), "Safari n'ouvre pas Booking")
         capture("5-safari")

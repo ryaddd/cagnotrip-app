@@ -38,6 +38,7 @@ jobs:
         run: |
           mkdir -p sortie
           xcrun simctl bootstatus "$IPHONE" -b
+          xcrun simctl launch "$IPHONE" com.apple.mobilesafari # premier démarrage de Safari, très lent, fait avant les tests
           xcrun simctl install "$IPHONE" dd/Build/Products/Debug-iphonesimulator/Cagnotrip.app
           xcrun simctl launch "$IPHONE" fr.cagnotrip.app
           sleep 45
