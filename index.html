@@ -30,11 +30,11 @@
   .heros > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
   .heros::after { content: ""; position: absolute; inset: 0; background: linear-gradient(rgb(15 47 60 / .5), rgb(15 47 60 / .05) 40%, rgb(15 47 60 / .82)); }
   .heros-texte { position: absolute; z-index: 1; inset: calc(14px + var(--haut)) var(--bord) 46px; max-width: 928px; margin: 0 auto; display: flex; flex-direction: column; }
-  .marque { display: flex; align-items: center; gap: 8px; margin: 0 0 auto; font-size: 1.2rem; font-weight: 700; }
+  .marque { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 1.2rem; font-weight: 700; }
   .marque svg { height: 30px; width: auto; }
   h1 { margin: 0; font-size: clamp(2.15rem, 9.4vw, 3.6rem); font-weight: 800; line-height: 1.04; letter-spacing: -.025em; text-wrap: balance; }
   h1 span { white-space: nowrap; }
-  .slogan { margin: 6px 0 0; font-size: 1.05rem; font-weight: 500; }
+  .slogan { margin: 4px 0 auto; font-size: 1.05rem; font-weight: 500; }
 
   /* Recherche */
   .recherche { position: relative; z-index: 1; max-width: 960px; margin: -26px auto 0; padding: 20px var(--bord) 0; background: var(--fond); border-radius: 26px 26px 0 0; }
@@ -147,8 +147,8 @@
     <img id="heros" alt="" decoding="async">
     <div class="heros-texte">
       <p class="marque"><svg viewBox="0 0 100 118" aria-hidden="true"><path d="M18.2 70.2A40 40 0 1 1 81.8 70.2L50 112Z" fill="#fff" stroke="#fff" stroke-width="5" stroke-linejoin="round"/><path d="M27 56a23 23 0 0 1 46 0Z" fill="#e8674a"/></svg>Cagnotrip</p>
-      <h1>Où partir avec <span id="montant">850 €</span> ?</h1>
       <p class="slogan">Ton budget, ton envie, ta destination</p>
+      <h1>Où partir avec <span id="montant">850 €</span> ?</h1>
     </div>
   </header>
   <form id="form" class="recherche">
