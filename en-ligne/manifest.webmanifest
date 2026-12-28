@@ -1,0 +1,10 @@
+{
+  "name": "Cagnotrip",
+  "short_name": "Cagnotrip",
+  "lang": "fr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef4f6",
+  "theme_color": "#eef4f6",
+  "icons": [{ "src": "icone-512.png", "sizes": "512x512", "type": "image/png" }, { "src": "icone-180.png", "sizes": "180x180", "type": "image/png" }]
+}

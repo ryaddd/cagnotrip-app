@@ -1,0 +1,41 @@
+# Fabrique l'app iPhone et la teste dans un simulateur. Résultat et captures : branche « captures ».
+name: App iPhone
+on:
+  push:
+    branches: [main]
+    paths: ["ios/**", "en-ligne/**", ".github/workflows/app-iphone.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: app-iphone
+  cancel-in-progress: true
+jobs:
+  tester:
+    runs-on: macos-15
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fabriquer et tester
+        run: |
+          set -o pipefail
+          mkdir -p sortie
+          id=$(xcrun simctl list devices available -j | python3 -c "import json,sys; print([d['udid'] for v in json.load(sys.stdin)['devices'].values() for d in v if d['name'].startswith('iPhone')][-1])")
+          xcodebuild test -project ios/Cagnotrip.xcodeproj -scheme Cagnotrip -destination "id=$id" \
+            -parallel-testing-enabled NO -resultBundlePath res.xcresult CODE_SIGNING_ALLOWED=NO 2>&1 | tee complet.log
+      - name: Garder le résultat et les captures
+        if: always()
+        run: |
+          mkdir -p sortie
+          echo "${{ job.status }} ${{ github.sha }}" > sortie/resultat.txt
+          xcodebuild -version >> sortie/resultat.txt
+          grep -E "error:|Test Case|\*\* |Executed" complet.log > sortie/journal.txt || true
+          tail -60 complet.log >> sortie/journal.txt || true
+          xcrun xcresulttool export attachments --path res.xcresult --output-path sortie || true
+          cd sortie
+          git init -q -b captures
+          git config user.name "Cagnotrip"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Captures de l'app"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" captures
