@@ -1,5 +1,5 @@
-# Fabrique l'app iPhone et la teste dans un simulateur, sur deux types de Mac (l'un des deux manque parfois).
-# Résultat et captures : branches « captures-macos-15 » et « captures-macos-15-intel ».
+# Fabrique l'app iPhone et la teste dans un simulateur, sur trois types de Mac (ils manquent parfois).
+# Résultat et captures : branches « captures-<type de Mac> ».
 name: App iPhone
 on:
   push:
@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mac: [macos-15, macos-15-intel]
+        mac: [macos-15, macos-15-intel, macos-26]
     runs-on: ${{ matrix.mac }}
     timeout-minutes: 45
     steps:
