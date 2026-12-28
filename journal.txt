@@ -1,0 +1,62 @@
+*** If you believe this error represents a bug, please attach the result bundle at /Users/runner/work/cagnotrip-app/cagnotrip-app/res.xcresult
+** TEST FAILED **
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Cagnotrip-fvkyztgxcgijqudqgfkxjkumaawe/Build/Products/Debug-iphonesimulator/CagnotripTests-Runner.app/Frameworks/XCUIAutomation.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework (in target 'CagnotripTests' from project 'Cagnotrip')
+    cd /Users/runner/work/cagnotrip-app/cagnotrip-app/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework /Users/runner/Library/Developer/Xcode/DerivedData/Cagnotrip-fvkyztgxcgijqudqgfkxjkumaawe/Build/Products/Debug-iphonesimulator/CagnotripTests-Runner.app/Frameworks
+warning: not stripping binary because it is signed: /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework/XCUIAutomation (in target 'CagnotripTests' from project 'Cagnotrip')
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Cagnotrip-fvkyztgxcgijqudqgfkxjkumaawe/Build/Products/Debug-iphonesimulator/CagnotripTests-Runner.app/Frameworks/XCTestSupport.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework (in target 'CagnotripTests' from project 'Cagnotrip')
+    cd /Users/runner/work/cagnotrip-app/cagnotrip-app/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework /Users/runner/Library/Developer/Xcode/DerivedData/Cagnotrip-fvkyztgxcgijqudqgfkxjkumaawe/Build/Products/Debug-iphonesimulator/CagnotripTests-Runner.app/Frameworks
+warning: not stripping binary because it is signed: /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestSupport.framework/XCTestSupport (in target 'CagnotripTests' from project 'Cagnotrip')
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Cagnotrip-fvkyztgxcgijqudqgfkxjkumaawe/Build/Products/Debug-iphonesimulator/CagnotripTests-Runner.app/Frameworks/XCTestCore.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework (in target 'CagnotripTests' from project 'Cagnotrip')
+    cd /Users/runner/work/cagnotrip-app/cagnotrip-app/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework /Users/runner/Library/Developer/Xcode/DerivedData/Cagnotrip-fvkyztgxcgijqudqgfkxjkumaawe/Build/Products/Debug-iphonesimulator/CagnotripTests-Runner.app/Frameworks
+warning: not stripping binary because it is signed: /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTestCore.framework/XCTestCore (in target 'CagnotripTests' from project 'Cagnotrip')
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Cagnotrip-fvkyztgxcgijqudqgfkxjkumaawe/Build/Products/Debug-iphonesimulator/CagnotripTests-Runner.app/Frameworks/XCTest.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework (in target 'CagnotripTests' from project 'Cagnotrip')
+    cd /Users/runner/work/cagnotrip-app/cagnotrip-app/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework /Users/runner/Library/Developer/Xcode/DerivedData/Cagnotrip-fvkyztgxcgijqudqgfkxjkumaawe/Build/Products/Debug-iphonesimulator/CagnotripTests-Runner.app/Frameworks
+warning: not stripping binary because it is signed: /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCTest.framework/XCTest (in target 'CagnotripTests' from project 'Cagnotrip')
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Cagnotrip-fvkyztgxcgijqudqgfkxjkumaawe/Build/Products/Debug-iphonesimulator/CagnotripTests-Runner.app/Frameworks/XCTAutomationSupport.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework (in target 'CagnotripTests' from project 'Cagnotrip')
+    cd /Users/runner/work/cagnotrip-app/cagnotrip-app/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework /Users/runner/Library/Developer/Xcode/DerivedData/Cagnotrip-fvkyztgxcgijqudqgfkxjkumaawe/Build/Products/Debug-iphonesimulator/CagnotripTests-Runner.app/Frameworks
+warning: not stripping binary because it is signed: /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework/XCTAutomationSupport (in target 'CagnotripTests' from project 'Cagnotrip')
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/Cagnotrip-fvkyztgxcgijqudqgfkxjkumaawe/Build/Products/Debug-iphonesimulator/CagnotripTests-Runner.app/Frameworks/Testing.framework /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'CagnotripTests' from project 'Cagnotrip')
+    cd /Users/runner/work/cagnotrip-app/cagnotrip-app/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -strip-unsigned-binaries -strip-deterministic -strip-tool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -resolve-src-symlinks /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /Users/runner/Library/Developer/Xcode/DerivedData/Cagnotrip-fvkyztgxcgijqudqgfkxjkumaawe/Build/Products/Debug-iphonesimulator/CagnotripTests-Runner.app/Frameworks
+warning: not stripping binary because it is signed: /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework/Testing (in target 'CagnotripTests' from project 'Cagnotrip')
+
+RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/Cagnotrip-fvkyztgxcgijqudqgfkxjkumaawe/Build/Products/Debug-iphonesimulator/CagnotripTests-Runner.app/PlugIns/CagnotripTests.xctest (in target 'CagnotripTests' from project 'Cagnotrip')
+    cd /Users/runner/work/cagnotrip-app/cagnotrip-app/ios
+    builtin-RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/Cagnotrip-fvkyztgxcgijqudqgfkxjkumaawe/Build/Products/Debug-iphonesimulator/CagnotripTests-Runner.app/PlugIns/CagnotripTests.xctest
+
+Touch /Users/runner/Library/Developer/Xcode/DerivedData/Cagnotrip-fvkyztgxcgijqudqgfkxjkumaawe/Build/Products/Debug-iphonesimulator/CagnotripTests-Runner.app/PlugIns/CagnotripTests.xctest (in target 'CagnotripTests' from project 'Cagnotrip')
+    cd /Users/runner/work/cagnotrip-app/cagnotrip-app/ios
+    /usr/bin/touch -c /Users/runner/Library/Developer/Xcode/DerivedData/Cagnotrip-fvkyztgxcgijqudqgfkxjkumaawe/Build/Products/Debug-iphonesimulator/CagnotripTests-Runner.app/PlugIns/CagnotripTests.xctest
+
+warning: Traditional headermap style is no longer supported; please migrate to using separate headermaps and set 'ALWAYS_SEARCH_USER_PATHS' to NO. (in target 'CagnotripTests' from project 'Cagnotrip')
+warning: Traditional headermap style is no longer supported; please migrate to using separate headermaps and set 'ALWAYS_SEARCH_USER_PATHS' to NO. (in target 'Cagnotrip' from project 'Cagnotrip')
+2026-12-28 12:36:10.861014+0000 CagnotripTests-Runner[4492:19588] [UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-28 12:36:10.871344+0000 CagnotripTests-Runner[4492:19588] [Default] Running tests...
+2026-12-28 12:37:16.569503+0000 CagnotripTests-Runner[4492:19588] [Default] Failed to initialize for UI testing: Error Domain=XCTDaemonErrorDomain Code=18 "Timed out waiting for AX loaded notification" UserInfo={NSLocalizedDescription=Timed out waiting for AX loaded notification}
+
+
+*** If you believe this error represents a bug, please attach the result bundle at /Users/runner/work/cagnotrip-app/cagnotrip-app/res.xcresult
+
+2026-12-28 12:41:07.534 xcodebuild[1432:7532] [MT] IDETestOperationsObserverDebug: 644.805 elapsed -- Testing started completed.
+2026-12-28 12:41:07.535 xcodebuild[1432:7532] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-28 12:41:07.535 xcodebuild[1432:7532] [MT] IDETestOperationsObserverDebug: 644.805 sec, +644.805 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/cagnotrip-app/cagnotrip-app/res.xcresult
+
+Testing failed:
+	CagnotripTests-Runner (4492) encountered an error (The test runner failed to initialize for UI testing. (Underlying Error: Timed out waiting for AX loaded notification))
+
+** TEST FAILED **
+
+Testing started
