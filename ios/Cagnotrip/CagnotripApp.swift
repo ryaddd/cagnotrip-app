@@ -6,7 +6,8 @@ struct CagnotripApp: App {
     var body: some Scene {
         WindowGroup {
             PageCagnotrip()
-                .ignoresSafeArea(edges: [.horizontal, .bottom]) // en haut, la page s'arrête sous l'heure et la batterie
+                .ignoresSafeArea() // la photo monte sous l'heure ; la page garde elle-même ses marges
+                .preferredColorScheme(.dark) // heure et batterie en blanc, sur la photo
                 .background(Color("Fond").ignoresSafeArea())
         }
     }
@@ -20,6 +21,7 @@ struct PageCagnotrip: UIViewRepresentable {
         let vue = WKWebView()
         vue.navigationDelegate = context.coordinator
         vue.uiDelegate = context.coordinator
+        vue.overrideUserInterfaceStyle = .light // la page et ses menus restent clairs
         vue.isOpaque = false
         vue.backgroundColor = UIColor(named: "Fond")
         vue.scrollView.contentInsetAdjustmentBehavior = .never // la page gère elle-même le bas de l'écran
