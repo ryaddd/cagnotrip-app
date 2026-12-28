@@ -6,7 +6,7 @@ struct CagnotripApp: App {
     var body: some Scene {
         WindowGroup {
             PageCagnotrip()
-                .ignoresSafeArea()
+                .ignoresSafeArea(edges: [.horizontal, .bottom]) // en haut, la page s'arrête sous l'heure et la batterie
                 .background(Color("Fond").ignoresSafeArea())
         }
     }
@@ -22,7 +22,7 @@ struct PageCagnotrip: UIViewRepresentable {
         vue.uiDelegate = context.coordinator
         vue.isOpaque = false
         vue.backgroundColor = UIColor(named: "Fond")
-        vue.scrollView.contentInsetAdjustmentBehavior = .never // la page gère elle-même l'encoche
+        vue.scrollView.contentInsetAdjustmentBehavior = .never // la page gère elle-même le bas de l'écran
         if let dossier = Bundle.main.url(forResource: "en-ligne", withExtension: nil) {
             vue.loadFileURL(dossier.appendingPathComponent("index.html"), allowingReadAccessTo: dossier)
         }

@@ -41,6 +41,8 @@ final class ParcoursTests: XCTestCase {
         XCTAssertTrue(lien.waitForExistence(timeout: 60))
         lien.tap()
         XCTAssertTrue(XCUIApplication(bundleIdentifier: "com.apple.mobilesafari").wait(for: .runningForeground, timeout: 30), "Safari ne s'ouvre pas")
-        XCTAssertNotEqual(app.state, .runningForeground)
+        let quitte = expectation(for: NSPredicate { _, _ in self.app.state != .runningForeground }, evaluatedWith: nil)
+        wait(for: [quitte], timeout: 15)
+        capture("5-safari")
     }
 }

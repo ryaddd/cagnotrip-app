@@ -59,6 +59,7 @@ jobs:
           mkdir -p sortie
           echo "${{ job.status }} ${{ github.sha }}" > sortie/resultat.txt
           xcodebuild -version >> sortie/resultat.txt
+          ls -d /Applications/Xcode*.app >> sortie/resultat.txt
           grep -hE "error:|Test Case|\*\* |Executed" fabrication.log test.log > sortie/journal.txt || true
           tail -40 test.log >> sortie/journal.txt || true
           xcrun xcresulttool export attachments --path res.xcresult --output-path sortie || true
