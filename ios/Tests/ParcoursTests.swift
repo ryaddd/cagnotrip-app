@@ -40,9 +40,10 @@ final class ParcoursTests: XCTestCase {
         let lien = app.webViews.links.matching(NSPredicate(format: "label BEGINSWITH 'Chercher un hôtel'")).firstMatch
         XCTAssertTrue(lien.waitForExistence(timeout: 60))
         lien.tap()
-        XCTAssertTrue(XCUIApplication(bundleIdentifier: "com.apple.mobilesafari").wait(for: .runningForeground, timeout: 30), "Safari ne s'ouvre pas")
-        let quitte = expectation(for: NSPredicate { _, _ in self.app.state != .runningForeground }, evaluatedWith: nil)
-        wait(for: [quitte], timeout: 15)
+        let safari = XCUIApplication(bundleIdentifier: "com.apple.mobilesafari")
+        XCTAssertTrue(safari.wait(for: .runningForeground, timeout: 30), "Safari ne s'ouvre pas")
+        let adresse = safari.descendants(matching: .any).matching(NSPredicate(format: "value CONTAINS[c] 'booking.com' OR label CONTAINS[c] 'booking.com'")).firstMatch
+        XCTAssertTrue(adresse.waitForExistence(timeout: 60), "Safari n'ouvre pas Booking")
         capture("5-safari")
     }
 }
