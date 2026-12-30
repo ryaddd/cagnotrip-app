@@ -1,0 +1,59 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9BCEBB3C-0C28-41F3-AB47-A863C2F4A483",
+        "deviceName" : "iPhone 16e",
+        "exportedFileName" : "C34A5D9B-C499-46C5-B9FA-E75930ED5909.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "5-safari_0_B79EEA63-4EAC-4559-8B3F-619C82C24D9C.png",
+        "timestamp" : 1798673583.108
+      }
+    ],
+    "testIdentifier" : "ParcoursTests/testReserverOuvreSafari()",
+    "testIdentifierURL" : "test://com.apple.xcode/Cagnotrip/CagnotripTests/ParcoursTests/testReserverOuvreSafari"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9BCEBB3C-0C28-41F3-AB47-A863C2F4A483",
+        "deviceName" : "iPhone 16e",
+        "exportedFileName" : "C8678505-6808-4D54-AE97-478EEDB0AE89.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "4-debloquer_0_E1454312-E18F-47AE-BB22-C1D9F954100D.png",
+        "timestamp" : 1798673623.94
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9BCEBB3C-0C28-41F3-AB47-A863C2F4A483",
+        "deviceName" : "iPhone 16e",
+        "exportedFileName" : "79BB55B3-3A15-4237-A935-25F367479E5A.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "3-sejour_0_2BF3C463-08C6-4C36-89A7-074D903D85DA.png",
+        "timestamp" : 1798673622.181
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9BCEBB3C-0C28-41F3-AB47-A863C2F4A483",
+        "deviceName" : "iPhone 16e",
+        "exportedFileName" : "879616C6-A7C9-4080-9130-59F3054393C7.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "2-destinations_0_717FE45D-ABCD-404C-90E6-6203B04F5C6E.png",
+        "timestamp" : 1798673618.882
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "9BCEBB3C-0C28-41F3-AB47-A863C2F4A483",
+        "deviceName" : "iPhone 16e",
+        "exportedFileName" : "0FBBC347-A44F-435F-B698-6A56466897BB.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "1-accueil_0_8782B5EC-1021-4DF5-BDAF-2EF87C4111ED.png",
+        "timestamp" : 1798673615.364
+      }
+    ],
+    "testIdentifier" : "ParcoursTests/testVoirUnSejour()",
+    "testIdentifierURL" : "test://com.apple.xcode/Cagnotrip/CagnotripTests/ParcoursTests/testVoirUnSejour"
+  }
+]
