@@ -1,0 +1,6 @@
+Query chain:
+ →Find: Target Application 'fr.cagnotrip.app'
+  ↪︎Find: Descendants matching type WebView
+    ↪︎Find: Descendants matching type Link
+      ↪︎Find: Elements matching predicate 'label BEGINSWITH "Chercher un hôtel"'
+        ↪︎Find: First Match

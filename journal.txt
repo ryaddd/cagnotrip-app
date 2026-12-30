@@ -1,0 +1,51 @@
+** TEST BUILD SUCCEEDED **
+Test Case '-[CagnotripTests.ParcoursTests testReserverOuvreSafari]' started.
+/Users/runner/work/cagnotrip-app/cagnotrip-app/ios/Tests/ParcoursTests.swift:51: error: -[CagnotripTests.ParcoursTests testReserverOuvreSafari] : Failed to get matching snapshots: Unable to perform work on main run loop, process main thread busy for 30.0s
+Test Case '-[CagnotripTests.ParcoursTests testReserverOuvreSafari]' failed (220.114 seconds).
+Test Case '-[CagnotripTests.ParcoursTests testVoirUnSejour]' started.
+/Users/runner/work/cagnotrip-app/cagnotrip-app/ios/Tests/ParcoursTests.swift:33: error: -[CagnotripTests.ParcoursTests testVoirUnSejour] : XCTAssertTrue failed - le bouton Débloquer ne répond pas
+Test Case '-[CagnotripTests.ParcoursTests testVoirUnSejour]' failed (113.793 seconds).
+	 Executed 2 tests, with 2 failures (0 unexpected) in 333.907 (333.911) seconds
+	 Executed 2 tests, with 2 failures (0 unexpected) in 333.907 (333.915) seconds
+	 Executed 2 tests, with 2 failures (0 unexpected) in 333.907 (333.919) seconds
+** TEST EXECUTE FAILED **
+    t =    95.33s             Checking existence of `StaticText (First Match)`
+    t =    95.60s             Capturing element debug description
+    t =    96.33s         Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    96.33s             Checking existence of `StaticText (First Match)`
+    t =    96.50s             Capturing element debug description
+    t =    97.33s         Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    97.33s             Checking existence of `StaticText (First Match)`
+    t =    97.50s             Capturing element debug description
+    t =    98.33s         Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    98.33s             Checking existence of `StaticText (First Match)`
+    t =    98.55s             Capturing element debug description
+    t =    99.30s         Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =    99.31s             Checking existence of `StaticText (First Match)`
+    t =    99.63s             Capturing element debug description
+    t =    99.64s         Checking existence of `StaticText (First Match)`
+    t =    99.98s     Collecting debug information to assist test failure triage
+    t =    99.98s         Requesting snapshot of accessibility hierarchy for app with pid 21435
+/Users/runner/work/cagnotrip-app/cagnotrip-app/ios/Tests/ParcoursTests.swift:33: error: -[CagnotripTests.ParcoursTests testVoirUnSejour] : XCTAssertTrue failed - le bouton Débloquer ne répond pas
+    t =   107.69s Tear Down
+Test Case '-[CagnotripTests.ParcoursTests testVoirUnSejour]' failed (113.793 seconds).
+Test Suite 'ParcoursTests' failed at 2026-12-30 23:38:16.604.
+	 Executed 2 tests, with 2 failures (0 unexpected) in 333.907 (333.911) seconds
+Test Suite 'CagnotripTests.xctest' failed at 2026-12-30 23:38:16.607.
+	 Executed 2 tests, with 2 failures (0 unexpected) in 333.907 (333.915) seconds
+Test Suite 'All tests' failed at 2026-12-30 23:38:16.609.
+	 Executed 2 tests, with 2 failures (0 unexpected) in 333.907 (333.919) seconds
+2026-12-30 23:40:35.854 xcodebuild[13916:43549] [MT] IDETestOperationsObserverDebug: 539.580 elapsed -- Testing started completed.
+2026-12-30 23:40:35.854 xcodebuild[13916:43549] [MT] IDETestOperationsObserverDebug: 0.001 sec, +0.001 sec -- start
+2026-12-30 23:40:35.854 xcodebuild[13916:43549] [MT] IDETestOperationsObserverDebug: 539.580 sec, +539.579 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/cagnotrip-app/cagnotrip-app/res.xcresult
+
+Failing tests:
+	ParcoursTests.testReserverOuvreSafari()
+	ParcoursTests.testVoirUnSejour()
+
+** TEST EXECUTE FAILED **
+
+Testing started

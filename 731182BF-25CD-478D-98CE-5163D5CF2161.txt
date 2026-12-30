@@ -1,0 +1,5 @@
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  ↪︎Find: Descendants matching type Any
+    ↪︎Find: Elements matching predicate 'value CONTAINS[c] "booking.com" OR label CONTAINS[c] "booking.com"'
+      ↪︎Find: First Match
