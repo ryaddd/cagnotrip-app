@@ -1,0 +1,59 @@
+[
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "06AAB959-2B6C-4DF0-98E2-359877513300",
+        "deviceName" : "iPhone 16",
+        "exportedFileName" : "180F68D1-C7D5-441E-8423-C7FA02CE78B8.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "5-safari_0_63164D59-16B2-41C8-A669-DC929D9FB302.png",
+        "timestamp" : 1798673684.93
+      }
+    ],
+    "testIdentifier" : "ParcoursTests/testReserverOuvreSafari()",
+    "testIdentifierURL" : "test://com.apple.xcode/Cagnotrip/CagnotripTests/ParcoursTests/testReserverOuvreSafari"
+  },
+  {
+    "attachments" : [
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "06AAB959-2B6C-4DF0-98E2-359877513300",
+        "deviceName" : "iPhone 16",
+        "exportedFileName" : "277F2071-903C-4B8F-8994-D7EC508476B6.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "4-debloquer_0_064EB9B4-2B1B-4B58-8C56-EE2861004BA9.png",
+        "timestamp" : 1798673791.673
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "06AAB959-2B6C-4DF0-98E2-359877513300",
+        "deviceName" : "iPhone 16",
+        "exportedFileName" : "CDE8BE8C-6140-4A96-9C24-BA2A036D791B.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "3-sejour_0_4167F243-329F-4096-B606-339697D97C01.png",
+        "timestamp" : 1798673789.529
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "06AAB959-2B6C-4DF0-98E2-359877513300",
+        "deviceName" : "iPhone 16",
+        "exportedFileName" : "AE54516C-79D2-4D57-B64E-CDFCAE250B30.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "2-destinations_0_2825D626-AF1F-462A-B5EC-DA8EA4C51FE1.png",
+        "timestamp" : 1798673785.495
+      },
+      {
+        "configurationName" : "Test Scheme Action",
+        "deviceId" : "06AAB959-2B6C-4DF0-98E2-359877513300",
+        "deviceName" : "iPhone 16",
+        "exportedFileName" : "B56612D8-7E31-45C1-A4BF-5399D0677200.png",
+        "isAssociatedWithFailure" : false,
+        "suggestedHumanReadableName" : "1-accueil_0_F1893FCA-BF32-40F3-8868-10BC8E994F8D.png",
+        "timestamp" : 1798673781.227
+      }
+    ],
+    "testIdentifier" : "ParcoursTests/testVoirUnSejour()",
+    "testIdentifierURL" : "test://com.apple.xcode/Cagnotrip/CagnotripTests/ParcoursTests/testVoirUnSejour"
+  }
+]

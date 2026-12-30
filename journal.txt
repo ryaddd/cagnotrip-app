@@ -1,0 +1,49 @@
+** TEST BUILD SUCCEEDED **
+Test Case '-[CagnotripTests.ParcoursTests testReserverOuvreSafari]' started.
+Test Case '-[CagnotripTests.ParcoursTests testReserverOuvreSafari]' passed (72.656 seconds).
+Test Case '-[CagnotripTests.ParcoursTests testVoirUnSejour]' started.
+Test Case '-[CagnotripTests.ParcoursTests testVoirUnSejour]' passed (105.458 seconds).
+	 Executed 2 tests, with 0 failures (0 unexpected) in 178.114 (178.118) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 178.114 (178.120) seconds
+	 Executed 2 tests, with 0 failures (0 unexpected) in 178.114 (178.132) seconds
+** TEST EXECUTE SUCCEEDED **
+    t =   100.42s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =   100.42s         Checking existence of `StaticText (First Match)`
+    t =   100.81s Added attachment named '3-sejour'
+    t =   100.81s Tap Button (First Match)
+    t =   100.81s     Wait for fr.cagnotrip.app to idle
+    t =   100.82s     Find the Button (First Match)
+    t =   101.03s     Check for interrupting elements affecting "Débloquer mon séjour, 5 €" Button
+    t =   101.14s     Synthesize event
+    t =   101.47s     Wait for fr.cagnotrip.app to idle
+    t =   101.48s Waiting 10.0s for StaticText (First Match) to exist
+    t =   102.52s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =   102.53s         Checking existence of `StaticText (First Match)`
+    t =   102.95s Added attachment named '4-debloquer'
+    t =   102.95s Tap "Retour à Cagnotrip" Link
+    t =   102.95s     Wait for fr.cagnotrip.app to idle
+    t =   102.96s     Find the "Retour à Cagnotrip" Link
+    t =   103.14s     Check for interrupting elements affecting "Retour à Cagnotrip" Link
+    t =   103.28s     Synthesize event
+    t =   103.62s     Wait for fr.cagnotrip.app to idle
+    t =   103.76s Waiting 10.0s for StaticText (First Match) to exist
+    t =   104.78s     Checking `Expect predicate `existsNoRetry == 1` for object StaticText (First Match)`
+    t =   104.78s         Checking existence of `StaticText (First Match)`
+    t =   105.12s Tear Down
+Test Case '-[CagnotripTests.ParcoursTests testVoirUnSejour]' passed (105.458 seconds).
+Test Suite 'ParcoursTests' passed at 2026-12-30 23:36:34.180.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 178.114 (178.118) seconds
+Test Suite 'CagnotripTests.xctest' passed at 2026-12-30 23:36:34.182.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 178.114 (178.120) seconds
+Test Suite 'All tests' passed at 2026-12-30 23:36:34.182.
+	 Executed 2 tests, with 0 failures (0 unexpected) in 178.114 (178.132) seconds
+2026-12-30 23:36:36.715 xcodebuild[10396:35434] [MT] IDETestOperationsObserverDebug: 217.777 elapsed -- Testing started completed.
+2026-12-30 23:36:36.715 xcodebuild[10396:35434] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-30 23:36:36.715 xcodebuild[10396:35434] [MT] IDETestOperationsObserverDebug: 217.779 sec, +217.779 sec -- end
+
+Test session results, code coverage, and logs:
+	/Users/runner/work/cagnotrip-app/cagnotrip-app/res.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
